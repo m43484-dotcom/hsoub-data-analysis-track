@@ -1,0 +1,17 @@
+[
+  {
+    "category":"Electronics",
+    "orders_count":3,
+    "total_revenue":13100
+  },
+  {
+    "category":"Office",
+    "orders_count":2,
+    "total_revenue":2000
+  },
+  {
+    "category":"Accessories",
+    "orders_count":2,
+    "total_revenue":1140
+  }
+]

@@ -1,0 +1,25 @@
+record_number,column,reference_value,supplied_value
+8,gender,male,female
+5,math score,76,20
+9,math score,64,50
+3,reading score,95,150
+4,reading score,57,95
+5,reading score,78,95
+6,reading score,83,160
+12,reading score,52,160
+18,reading score,32,160
+25,reading score,71,160
+32,reading score,65,160
+42,reading score,73,160
+49,reading score,74,160
+69,reading score,58,160
+92,reading score,34,160
+114,reading score,58,160
+134,reading score,81,160
+154,reading score,49,160
+171,reading score,73,160
+6,writing score,78,120.0
+11,writing score,52,130.0
+13,writing score,73,400.0
+21,writing score,63,
+25,writing score,80,

@@ -1,0 +1,68 @@
+[
+  {
+    "order_id":5001,
+    "customer_id":101,
+    "category":"Electronics",
+    "quantity":2,
+    "unit_price":2400,
+    "total_amount":4800,
+    "customer_name":"Abdullah Al-Harbi",
+    "city":"Makkah",
+    "tier":"Gold"
+  },
+  {
+    "order_id":5002,
+    "customer_id":102,
+    "category":"Accessories",
+    "quantity":4,
+    "unit_price":150,
+    "total_amount":600,
+    "customer_name":"Noura Al-Qahtani",
+    "city":"Jeddah",
+    "tier":"Silver"
+  },
+  {
+    "order_id":5003,
+    "customer_id":103,
+    "category":"Electronics",
+    "quantity":1,
+    "unit_price":3900,
+    "total_amount":3900,
+    "customer_name":"Faisal Al-Otaibi",
+    "city":"Riyadh",
+    "tier":"Gold"
+  },
+  {
+    "order_id":5004,
+    "customer_id":101,
+    "category":"Office",
+    "quantity":3,
+    "unit_price":350,
+    "total_amount":1050,
+    "customer_name":"Abdullah Al-Harbi",
+    "city":"Makkah",
+    "tier":"Gold"
+  },
+  {
+    "order_id":5005,
+    "customer_id":104,
+    "category":"Accessories",
+    "quantity":2,
+    "unit_price":220,
+    "total_amount":440,
+    "customer_name":"Lama Al-Zahrani",
+    "city":"Makkah",
+    "tier":"Bronze"
+  },
+  {
+    "order_id":5006,
+    "customer_id":109,
+    "category":"Office",
+    "quantity":1,
+    "unit_price":500,
+    "total_amount":500,
+    "customer_name":null,
+    "city":null,
+    "tier":null
+  }
+]

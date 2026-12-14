@@ -1,0 +1,8 @@
+category,category_value,customers,churn_rate
+location_code,408,838,0.14558472553699284
+location_code,415,1655,0.14259818731117824
+location_code,510,840,0.1488095238095238
+push_status,no,2411,0.1671505599336375
+push_status,yes,922,0.08676789587852494
+credit_card_info_save,no,3010,0.11495016611295682
+credit_card_info_save,yes,323,0.4241486068111455

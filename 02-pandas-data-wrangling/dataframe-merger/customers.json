@@ -1,0 +1,26 @@
+[
+  {
+    "customer_id": 101,
+    "customer_name": "Abdullah Al-Harbi",
+    "city": "Makkah",
+    "tier": "Gold"
+  },
+  {
+    "customer_id": 102,
+    "customer_name": "Noura Al-Qahtani",
+    "city": "Jeddah",
+    "tier": "Silver"
+  },
+  {
+    "customer_id": 103,
+    "customer_name": "Faisal Al-Otaibi",
+    "city": "Riyadh",
+    "tier": "Gold"
+  },
+  {
+    "customer_id": 104,
+    "customer_name": "Lama Al-Zahrani",
+    "city": "Makkah",
+    "tier": "Bronze"
+  }
+]

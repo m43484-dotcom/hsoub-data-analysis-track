@@ -1,0 +1,9 @@
+{
+  "rows": 3333,
+  "columns": 20,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "churned_customers": 483,
+  "retained_customers": 2850,
+  "churn_rate_percent": 14.49
+}

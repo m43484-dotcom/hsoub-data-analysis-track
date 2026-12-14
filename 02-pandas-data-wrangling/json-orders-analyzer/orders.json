@@ -1,0 +1,51 @@
+[
+  {
+    "order_id": 3001,
+    "city": "Makkah",
+    "category": "Electronics",
+    "quantity": 2,
+    "unit_price": 2600
+  },
+  {
+    "order_id": 3002,
+    "city": "Jeddah",
+    "category": "Accessories",
+    "quantity": 5,
+    "unit_price": 140
+  },
+  {
+    "order_id": 3003,
+    "city": "Riyadh",
+    "category": "Electronics",
+    "quantity": 1,
+    "unit_price": 4200
+  },
+  {
+    "order_id": 3004,
+    "city": "Makkah",
+    "category": "Accessories",
+    "quantity": 4,
+    "unit_price": 110
+  },
+  {
+    "order_id": 3005,
+    "city": "Jeddah",
+    "category": "Electronics",
+    "quantity": 2,
+    "unit_price": 1850
+  },
+  {
+    "order_id": 3006,
+    "city": "Riyadh",
+    "category": "Office",
+    "quantity": 3,
+    "unit_price": 400
+  },
+  {
+    "order_id": 3007,
+    "city": "Makkah",
+    "category": "Office",
+    "quantity": 2,
+    "unit_price": 400
+  }
+]

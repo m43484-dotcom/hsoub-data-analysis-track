@@ -1,0 +1,1 @@
+"""Introductory Matplotlib plotting project."""

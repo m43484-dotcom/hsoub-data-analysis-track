@@ -1,0 +1,1 @@
+"""Titanic bar-plot project."""

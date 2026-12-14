@@ -1,0 +1,11 @@
+Year,Country,Happiness Rank,Happiness Score,Economy (GDP per Capita),Family,Health (Life Expectancy),Freedom,Trust (Government Corruption),Generosity,Data Status
+2021,Finland,1,7.120,1.480,1.300,0.880,0.680,0.350,0.200,synthetic example
+2021,Denmark,2,7.060,1.520,1.320,0.900,0.690,0.380,0.280,synthetic example
+2021,Norway,3,7.040,1.580,1.300,0.890,0.680,0.360,0.250,synthetic example
+2021,Iceland,4,6.980,1.500,1.280,0.910,0.670,0.150,0.320,synthetic example
+2021,Switzerland,5,6.950,1.560,1.270,0.920,0.660,0.330,0.250,synthetic example
+2021,Netherlands,6,6.900,1.490,1.260,0.900,0.650,0.300,0.340,synthetic example
+2021,Sweden,7,6.870,1.470,1.280,0.900,0.650,0.380,0.290,synthetic example
+2021,New Zealand,8,6.840,1.400,1.250,0.890,0.670,0.420,0.350,synthetic example
+2021,Canada,9,6.800,1.460,1.290,0.890,0.640,0.330,0.310,synthetic example
+2021,Austria,10,6.770,1.480,1.260,0.890,0.630,0.300,0.240,synthetic example

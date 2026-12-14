@@ -1,0 +1,62 @@
+[
+  {
+    "city": "Makkah",
+    "category": "Electronics",
+    "month": "Jan",
+    "revenue": 4800
+  },
+  {
+    "city": "Makkah",
+    "category": "Electronics",
+    "month": "Feb",
+    "revenue": 5200
+  },
+  {
+    "city": "Makkah",
+    "category": "Accessories",
+    "month": "Jan",
+    "revenue": 900
+  },
+  {
+    "city": "Makkah",
+    "category": "Accessories",
+    "month": "Feb",
+    "revenue": 1100
+  },
+  {
+    "city": "Jeddah",
+    "category": "Electronics",
+    "month": "Jan",
+    "revenue": 3700
+  },
+  {
+    "city": "Jeddah",
+    "category": "Electronics",
+    "month": "Feb",
+    "revenue": 4100
+  },
+  {
+    "city": "Jeddah",
+    "category": "Accessories",
+    "month": "Jan",
+    "revenue": 700
+  },
+  {
+    "city": "Jeddah",
+    "category": "Accessories",
+    "month": "Feb",
+    "revenue": 850
+  },
+  {
+    "city": "Riyadh",
+    "category": "Electronics",
+    "month": "Jan",
+    "revenue": 4200
+  },
+  {
+    "city": "Riyadh",
+    "category": "Electronics",
+    "month": "Feb",
+    "revenue": 4600
+  }
+]

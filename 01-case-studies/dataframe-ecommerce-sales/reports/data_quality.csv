@@ -1,0 +1,13 @@
+﻿Source,Rows Read,Clean Rows,Blank Rows,Repeated Headers,Invalid Rows
+Sales_analysis_source.csv,12036,11986,32,18,0
+Sales_April_2019.csv,11686,11629,40,17,0
+Sales_August_2019.csv,25117,24989,80,48,0
+Sales_December_2019.csv,16635,16554,48,33,0
+Sales_February_2019.csv,12011,11957,28,26,0
+Sales_January_2019.csv,17661,17580,45,36,0
+Sales_July_2019.csv,13622,13556,43,23,0
+Sales_June_2019.csv,15226,15154,37,35,0
+Sales_March_2019.csv,18383,18289,59,35,0
+Sales_May_2019.csv,9723,9681,26,16,0
+Sales_November_2019.csv,20379,20284,62,33,0
+Sales_October_2019.csv,14371,14291,45,35,0

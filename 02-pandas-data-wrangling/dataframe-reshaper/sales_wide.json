@@ -1,0 +1,37 @@
+[
+  {
+    "city":"Jeddah",
+    "category":"Accessories",
+    "Feb":850,
+    "Jan":700,
+    "total_two_months":1550
+  },
+  {
+    "city":"Jeddah",
+    "category":"Electronics",
+    "Feb":4100,
+    "Jan":3700,
+    "total_two_months":7800
+  },
+  {
+    "city":"Makkah",
+    "category":"Accessories",
+    "Feb":1100,
+    "Jan":900,
+    "total_two_months":2000
+  },
+  {
+    "city":"Makkah",
+    "category":"Electronics",
+    "Feb":5200,
+    "Jan":4800,
+    "total_two_months":10000
+  },
+  {
+    "city":"Riyadh",
+    "category":"Electronics",
+    "Feb":4600,
+    "Jan":4200,
+    "total_two_months":8800
+  }
+]
