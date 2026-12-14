@@ -1,43 +1,28 @@
-# مسار تحليل البيانات | Data Analysis Learning Path
+﻿# Hsoub Data Analysis Track (مسار تحليل البيانات)
 
-## العربية
-
-هذا المستودع يجمع مشاريع أكاديمية حسوب لتعلم وتحليل البيانات بلغة Python. تم تنظيم المشاريع في مسارات واضحة حسب الموضوع، مع الحفاظ على جميع ملفات الأكواد ودفاتر Jupyter وبيانات CSV الأصلية والمخرجات.
-
-### الأدوات المستخدمة
-
-- **Python** لتنفيذ التحليل وكتابة الأدوات البرمجية.
-- **Pandas** لتنظيف البيانات ودمجها واستكشافها وتحليلها إحصائيًا.
-- **Matplotlib** لإنشاء الرسوم الأساسية وتخصيصها.
-- **Seaborn** لإنشاء تصورات إحصائية وأنيقة.
-
-### فهرس الأقسام والمشاريع
-
-| القسم | الوصف | المشاريع |
-|---|---|---|
-| [01-case-studies](./01-case-studies/) | دراسات حالة وتحليلات شاملة | [csv-sales-analyzer](./01-case-studies/csv-sales-analyzer/) · [bank-marketing](./01-case-studies/dataframe-bank-marketing/) · [car-sales](./01-case-studies/dataframe-car-sales/) · [customer-behavior](./01-case-studies/dataframe-customer-behavior/) · [ecommerce-sales](./01-case-studies/dataframe-ecommerce-sales/) · [marketing-campaign](./01-case-studies/dataframe-marketing-campaign/) · [student-performance](./01-case-studies/dataframe-student-performance/) |
-| [02-pandas-data-wrangling](./02-pandas-data-wrangling/) | تنظيف Pandas ودمجه واكتشاف البيانات والإحصاء | [column-cleaner](./02-pandas-data-wrangling/dataframe-column-cleaner/) · [compare-students-stats](./02-pandas-data-wrangling/dataframe-compare-students-stats/) · [correlations](./02-pandas-data-wrangling/dataframe-correlations/) · [data-discovery](./02-pandas-data-wrangling/dataframe-data-discovery/) · [describe-stats](./02-pandas-data-wrangling/dataframe-describe-stats/) · [groupby](./02-pandas-data-wrangling/dataframe-groupby/) · [iterator](./02-pandas-data-wrangling/dataframe-iterator/) · [merger](./02-pandas-data-wrangling/dataframe-merger/) · [reshaper](./02-pandas-data-wrangling/dataframe-reshaper/) · [selector](./02-pandas-data-wrangling/dataframe-selector/) · [statistical-functions](./02-pandas-data-wrangling/dataframe-statistical-functions/) · [std-mode](./02-pandas-data-wrangling/dataframe-std-mode/) · [json-orders-analyzer](./02-pandas-data-wrangling/json-orders-analyzer/) · [Project CSV](./02-pandas-data-wrangling/Project%20CSV/) |
-| [03-matplotlib-visualizations](./03-matplotlib-visualizations/) | دروس الرسوم البيانية باستخدام Matplotlib | [histogram](./03-matplotlib-visualizations/dataframe-histogram/) · [kde-boxplot](./03-matplotlib-visualizations/dataframe-kde-boxplot/) · [line-bar](./03-matplotlib-visualizations/dataframe-line-bar/) · [matplotlib-intro](./03-matplotlib-visualizations/dataframe-matplotlib-intro/) · [normal-distribution](./03-matplotlib-visualizations/dataframe-normal-distribution/) · [pie-chart](./03-matplotlib-visualizations/dataframe-pie-chart/) · [scatter-plots](./03-matplotlib-visualizations/dataframe-scatter-plots/) · [subplot](./03-matplotlib-visualizations/dataframe-subplot/) · [visualize-correlations](./03-matplotlib-visualizations/dataframe-visualize-correlations/) |
-| [04-seaborn-visualizations](./04-seaborn-visualizations/) | دروس التصورات الإحصائية باستخدام Seaborn | [barplot](./04-seaborn-visualizations/dataframe-seaborn-barplot/) · [boxplot](./04-seaborn-visualizations/dataframe-seaborn-boxplot/) · [countplot](./04-seaborn-visualizations/dataframe-seaborn-countplot/) · [intro](./04-seaborn-visualizations/dataframe-seaborn-intro/) · [lineplot](./04-seaborn-visualizations/dataframe-seaborn-lineplot/) · [scatterplot](./04-seaborn-visualizations/dataframe-seaborn-scatterplot/) |
+المسار الثاني من **دورة الذكاء الاصطناعي — أكاديمية حسوب**، يغطي دورة حياة تحليل البيانات الكاملة بدءاً من الاستكشاف والتنظيف والإحصاء الوصفي وحتى التمثيل المرئي المتقدم وتنفيذ 6 مشاريع تطبيقية شاملة.
 
 ---
 
-## English
+## منهج المسار والموضوعات المغطاة (12 وحدة)
 
-This repository collects Hsoub Academy projects for learning and practicing data analysis with Python. Projects are organized into clear topic-based sections while preserving every source file, Jupyter notebook, original CSV dataset, and generated output.
+1. **مدخل:** التعريف بالمسار، مدخل إلى تحليل البيانات، وتهيئة بيئة العمل.
+2. **التعامل مع البيانات والإحصاء (Pandas):**
+   - قراءة ومعالجة ملفات CSV و JSON، ودمج أطر البيانات (Merging) وإعادة تشكيلها (Reshaping).
+   - تحديد البيانات، الدوران على القيم، وتنظيف الأعمدة والبيانات (Data Discovery & Data Cleaning).
+   - دوال الإحصاء الوصفي (describe، Std، Mode)، تجميع البيانات عبر groupby، وتحليل الترابطات بين الأعمدة.
+3. **تمثيل البيانات مرئياً عبر Pandas:** المدرج التكراري (Histogram)، مخطط الكثافة والصندوق (Density & Box Plots)، والتوزع الطبيعي.
+4. **تحليل البيانات مرئياً عبر Matplotlib:** المخططات الخطية (Line)، الأعمدة (Bar)، الدائرية (Pie)، الرسوم الفرعية (Subplot)، ومخططات التشتت (Scatter Plots).
+5. **تمثيل البيانات مرئياً عبر Seaborn:** المخططات الخطية متعددة المتغيرات، مخططات الأشرطة والعدد (Bar & Count Plots)، التشتت، ومخطط الصندوق (Box Plot).
+6. **المشاريع التطبيقية الستة المنجزة في المسار:**
+   - **المشروع 1:** تحليل أداء الطلاب في إحدى المدارس (جلب، استكشاف، تنظيف، وتمثيل مرئي).
+   - **المشروع 2:** تحليل بيانات متجر إلكتروني لتحسين استراتيجية المبيعات.
+   - **المشروع 3:** تحليل سلوك العملاء.
+   - **المشروع 4:** تحليل بيانات الحملات التسويقية لتحسين استراتيجيتها.
+   - **المشروع 5:** تحليل بيانات حملة تسويقية لبنك للتنبؤ باشتراك العملاء.
+   - **المشروع 6:** تحليل مبيعات السيارات والتقارير الاستكشافية الآلية عبر ydata-profiling.
 
-### Tools Used
+---
 
-- **Python** for analysis and utility scripts.
-- **Pandas** for cleaning, merging, exploring, and statistically analyzing data.
-- **Matplotlib** for creating and customizing charts.
-- **Seaborn** for producing polished statistical visualizations.
-
-### Section and Project Index
-
-| Section | Description | Projects |
-|---|---|---|
-| [01-case-studies](./01-case-studies/) | Large case studies and end-to-end analyses | [csv-sales-analyzer](./01-case-studies/csv-sales-analyzer/) · [bank-marketing](./01-case-studies/dataframe-bank-marketing/) · [car-sales](./01-case-studies/dataframe-car-sales/) · [customer-behavior](./01-case-studies/dataframe-customer-behavior/) · [ecommerce-sales](./01-case-studies/dataframe-ecommerce-sales/) · [marketing-campaign](./01-case-studies/dataframe-marketing-campaign/) · [student-performance](./01-case-studies/dataframe-student-performance/) |
-| [02-pandas-data-wrangling](./02-pandas-data-wrangling/) | Pandas cleaning, merging, discovery, and statistics lessons | [column-cleaner](./02-pandas-data-wrangling/dataframe-column-cleaner/) · [compare-students-stats](./02-pandas-data-wrangling/dataframe-compare-students-stats/) · [correlations](./02-pandas-data-wrangling/dataframe-correlations/) · [data-discovery](./02-pandas-data-wrangling/dataframe-data-discovery/) · [describe-stats](./02-pandas-data-wrangling/dataframe-describe-stats/) · [groupby](./02-pandas-data-wrangling/dataframe-groupby/) · [iterator](./02-pandas-data-wrangling/dataframe-iterator/) · [merger](./02-pandas-data-wrangling/dataframe-merger/) · [reshaper](./02-pandas-data-wrangling/dataframe-reshaper/) · [selector](./02-pandas-data-wrangling/dataframe-selector/) · [statistical-functions](./02-pandas-data-wrangling/dataframe-statistical-functions/) · [std-mode](./02-pandas-data-wrangling/dataframe-std-mode/) · [json-orders-analyzer](./02-pandas-data-wrangling/json-orders-analyzer/) · [Project CSV](./02-pandas-data-wrangling/Project%20CSV/) |
-| [03-matplotlib-visualizations](./03-matplotlib-visualizations/) | Matplotlib chart lessons | [histogram](./03-matplotlib-visualizations/dataframe-histogram/) · [kde-boxplot](./03-matplotlib-visualizations/dataframe-kde-boxplot/) · [line-bar](./03-matplotlib-visualizations/dataframe-line-bar/) · [matplotlib-intro](./03-matplotlib-visualizations/dataframe-matplotlib-intro/) · [normal-distribution](./03-matplotlib-visualizations/dataframe-normal-distribution/) · [pie-chart](./03-matplotlib-visualizations/dataframe-pie-chart/) · [scatter-plots](./03-matplotlib-visualizations/dataframe-scatter-plots/) · [subplot](./03-matplotlib-visualizations/dataframe-subplot/) · [visualize-correlations](./03-matplotlib-visualizations/dataframe-visualize-correlations/) |
-| [04-seaborn-visualizations](./04-seaborn-visualizations/) | Seaborn statistical visualization lessons | [barplot](./04-seaborn-visualizations/dataframe-seaborn-barplot/) · [boxplot](./04-seaborn-visualizations/dataframe-seaborn-boxplot/) · [countplot](./04-seaborn-visualizations/dataframe-seaborn-countplot/) · [intro](./04-seaborn-visualizations/dataframe-seaborn-intro/) · [lineplot](./04-seaborn-visualizations/dataframe-seaborn-lineplot/) · [scatterplot](./04-seaborn-visualizations/dataframe-seaborn-scatterplot/) |
+## التقنيات والمكتبات المستخدمة
+- **Python 3** | **Pandas** | **NumPy** | **Matplotlib** | **Seaborn** | **ydata-profiling** | **Jupyter Notebook**
